@@ -26,6 +26,9 @@ We are aiming to support as many browsers and devices as possible, but generally
 
 
 ***
+
+## Other pages 
+
 For developers, you may be interested in:
 
 * [Source Tree](Source-Tree)
