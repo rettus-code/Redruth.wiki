@@ -28,8 +28,6 @@ We are aiming to support as many browsers and devices as possible, but generally
 ***
 For developers, you may be interested in:
 
-* Frequently asked Questions
-
 * [Source Tree](Source-Tree)
 
 * [Deployment](Deployment-Guide)
