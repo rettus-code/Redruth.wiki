@@ -32,5 +32,5 @@ For developers, you may be interested in:
 
 * [Source Tree](Source-Tree)
 
-* Deployment
+* [Deployment](Deployment-Guide)
 
